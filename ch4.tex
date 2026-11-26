@@ -726,9 +726,9 @@ Therefore, $Y$ is larger on average. The second question is somewhat ambiguous, 
 \begin{example}
 Edward lives in a country with an unreliable mail system, where 7\% of parcels do not make it to their destination. He wants to send two books to his brother, each with a value of \$20. If he sends them in one parcel, the postage is \$5.20, and if he sends them separately, the postage is \$3.30 for each book. To minimize his expected losses, which method is preferable?
 
-Let $X \sim \Bernoulli(0.07)$, then sending both books in one parcel, the \$5.20 postage charge always applies, and \$40 is lost if $X = 1$. If $L$ represents Edward's loss, then $L = 5.20 + 40X$, and therefore $E(L) = 5.20 + 40E(X) = 5.20 + 40 \cdot 0.07 = 8$.
+With both books in one parcel, the \$5.20 postage charge always applies, and another \$40 is lost 7\% of the time. If $L$ represents Edward's loss, then $L = 5.20 + 40X$, where $X \sim \Bernoulli(0.07)$, and we can calculate $E(L) = (5.20)(0.93) + (45.20)(0.07) = 8$.
 
-If the two books are each sent separately, then $L = 6.60 + 20Y$, where $Y \sim \Binomial(2,0.07)$. Thus, $E(L) = 6.60 + 20E(Y) = 6.60 + 20 \cdot 2 \cdot 0.07 = 9.4$, so sending both books in one package is the option with the smaller expected loss.
+If the two books are sent in separate parcels, then $L = 6.60 + 20Y$, where $Y \sim \Binomial(2,0.07)$. Thus, $E(L) = (6.60)(\binom{2}{0}(0.07)^0(0.93)^2) + (26.60)(\binom{2}{1}(0.07)^1(0.93)^1) + (46.60)(\binom{2}{2}(0.07)^2(0.93)^0) = 9.4$, so sending both books in one package is the option with the smaller expected loss.
 \end{example}
 
 \section{Continuous Random Variables}\label{ContinuousRVSection}
